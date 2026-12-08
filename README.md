@@ -20,7 +20,56 @@ A passionate digital professional interested in Web Development, Digital Marketi
 - 🎨 Website Design & Digital Branding
 - 🤖 Exploring AI Tools & Automation
 - 🌱 Always learning something new
+---
 
+## 🚀 What I Do
+
+- 🌐 Web Development & Website Design
+- 📈 Digital Marketing & Meta Ads
+- 💼 Business Development & Growth Strategy
+- 🎨 Digital Branding & Creative Design
+- 🤖 AI Tools, Automation & New Technologies
+- ⚡ Exploring innovative digital solutions
+
+## 💻 Technologies & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,wordpress,github,vscode,git,figma,canva" />
+</p>
+
+## 🎯 Currently Exploring
+
+- Advanced Web Development
+- AI-Powered Automation
+- Digital Marketing Strategies
+- Modern Website Experiences
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=official-krishna-0009&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=official-krishna-0009&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=official-krishna-0009&theme=tokyonight&hide_border=true" width="70%" />
+</p>
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://github.com/official-krishna-0009">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <b>✨ Building Skills | Creating Solutions | Growing Every Day ✨</b>
+</p>
 ---
 
 ## ⚡ MY EXPERTISE & INTERESTS
